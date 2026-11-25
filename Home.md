@@ -68,24 +68,17 @@ The established model includes:
 - No Shopping links.
 - No separate Person table at this time (to accomodate my sister's collection).
 
-## 4. Acquisition workflow
 
-When an item is acquire from the Wishlist:
-1. Retrieve the Wishlist record.
-2. Create the Inventory record.
-3. Copy the metadata.
-4. Preserve CollectionID.
-5. Create Inventory-Genre relationships.
-6. Confirm successful creation.
-7. Delete the Wishlist record.
-8. Commit the transaction.
-If anything fails, the original Wishlist record remains.
+## 4. Explicitly Out of Scope
 
-Direct additions to Inventory must also be supported.
+Deferred:
+- Digital media tracking
+- In-app AI
+- Advanced reporting/statistics
+- Random movie selection
+- User interactions
 
-## 5. Import and export
-- Import the existing spreadsheet into the database.
-- Preserve application IDs when available.
-- Keep IMDb IDs separate from application IDs.
-- Export collection data back into a portable spreadsheet.
-- Maintain the spreadsheet as an independent representation of the collection.
+Excluded:
+- Automated Collection suggestions (Not planned)
+- Person/Actor database (Excluded)
+
